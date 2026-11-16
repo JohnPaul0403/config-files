@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "plugins": {
+    "postman@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "~/.claude/plugins/cache/claude-plugins-official/postman/2.3.0",
+        "version": "2.3.0",
+        "installedAt": "2026-10-12T08:58:13.670Z",
+        "lastUpdated": "2026-11-06T03:22:09.047Z",
+        "gitCommitSha": "1fdd3f1e2736c7cb83780a221cb9f83641215ab7"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "~/.claude/plugins/cache/claude-plugins-official/frontend-design/1.1.1",
+        "version": "1.1.1",
+        "installedAt": "2026-10-27T03:52:56.249Z",
+        "lastUpdated": "2026-10-28T12:10:52.908Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "lemo-opuscar@lemolab": [
+      {
+        "scope": "user",
+        "installPath": "~/.claude/plugins/cache/lemolab/lemo-opuscar/bebbbe1aa92a",
+        "version": "bebbbe1aa92a",
+        "installedAt": "2026-11-06T03:18:52.621Z",
+        "lastUpdated": "2026-11-06T03:18:52.621Z",
+        "gitCommitSha": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00"
+      }
+    ]
+  }
+}

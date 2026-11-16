@@ -1,0 +1,8 @@
+# Never commit secrets
+ssh/id_ed25519
+ssh/id_*
+!ssh/*.pub
+.env
+*.pem
+*.key
+.DS_Store

@@ -1,0 +1,17 @@
+# ~/.zshrc for WSL (Ubuntu). Adapted from the macOS .zshrc in shell/mac-original/.
+# Dropped: Homebrew/RVM/Arc/Android-on-macOS paths. Ruby comes from mise, Node from nvm.
+
+export PATH="$HOME/.local/bin:$HOME/.bun/bin:$HOME/go/bin:$HOME/.cargo/bin:$PATH"
+export PATH="$HOME/.config/composer/vendor/bin:$PATH"
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+
+# Flutter / Android: install the Android SDK on the Windows side and point WSL at it if needed
+# export ANDROID_HOME="/mnt/c/Users/<you>/AppData/Local/Android/Sdk"
+# export PATH="$PATH:$HOME/flutter/bin"
+
+command -v mise   >/dev/null && eval "$(mise activate zsh)"
+command -v zoxide >/dev/null && eval "$(zoxide init zsh)"
+command -v starship >/dev/null && eval "$(starship init zsh)"

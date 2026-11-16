@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "~/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-11-15T16:07:51.150Z"
+  },
+  "lemolab": {
+    "source": {
+      "source": "github",
+      "repo": "lemomo-ai/lemo-opuscar"
+    },
+    "installLocation": "~/.claude/plugins/marketplaces/lemolab",
+    "lastUpdated": "2026-11-06T03:18:31.087Z"
+  }
+}

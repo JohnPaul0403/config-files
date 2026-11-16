@@ -1,0 +1,13 @@
+amrude NO-REMOTE
+blogs_app NO-REMOTE
+capstone_demo https://github.com/CodeCanvasOrg/capstone_demo.git
+company_website https://github.com/tastica/company_website.git
+demo_project https://github.com/CodeCanvasOrg/project_demo.git
+exoplanet_similator NO-REMOTE
+gin-quickstart NO-REMOTE
+go_start NO-REMOTE
+pasteleria_cruz https://github.com/tastica/pasteleria_cruz.git
+prototype https://github.com/JohnPaul0403/tastica_prototype.git
+tastica https://github.com/tastica/tastica_web.git
+lemo-opuscar NO-REMOTE
+lemo-opuscar-lib https://github.com/lemomo-ai/lemo-opuscar.git
