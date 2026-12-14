@@ -20,6 +20,21 @@ steps in order, and stop to ask John when a step needs a secret or a login. Do n
    (theme Catppuccin Mocha, FiraCode Nerd Font 14, opacity 0.95). Mirror it in Windows Terminal.
 4. In `%UserProfile%\.wslconfig`, give WSL enough memory, e.g. `[wsl2]` then `memory=8GB`.
 
+## 0b. Read this first (added 2026-12-14, second migration: WSL machine -> new machine)
+John also left a private folder named `machine-migration-2026-12-14` (it was in `C:\Users\John\` on the
+old PC). It holds the secrets, project snapshots and agent memory that this public repo must never contain.
+Its `HANDOFF.md` is the takeover guide; follow it together with this file.
+
+What the old WSL machine actually ran, beyond the steps below:
+- **Shell:** the live `~/.zshrc` was the oh-my-zsh one (`shell/zshrc.live`: robbyrussell theme, bun, nvm,
+  railway env, linuxbrew + `tms` tmux-sessionizer), not `shell/zshrc.wsl`. Ask John which one he wants.
+  `install.sh` installs oh-my-zsh but still links `zshrc.wsl`.
+- **Extra CLIs:** railway, cloudflared (tunnel creds in `~/.cloudflared`), gh, Go in `~/.local/go`, terraform,
+  lazygit, yazi, rendercv (`uv tool`), linuxbrew with `tms`, codex (`codex/config.toml`), opencode.
+- **Lists:** `packages/apt-manual.txt`, `packages/npm-global.json`, `packages/repos.txt`, `packages/skills-lock.json`.
+- **Claude settings:** the live `settings.json` also had an `autoMode` block describing the amrude-ecommerce
+  infrastructure. It is left out of this public repo; the full file is in the migration folder's secrets.
+
 ## 1. Clone this repo inside WSL
     git clone <this-repo-url> ~/dev-env-backup && cd ~/dev-env-backup
 
@@ -30,7 +45,7 @@ It installs apt packages and the toolchains (starship, uv, bun, mise, rustup, nv
 global CLIs, and tpm, then symlinks configs into place. Re-running is safe.
 
 Not automated (do these by hand, see the comments at the end of the toolchains block in `install.sh`):
-Go (latest from go.dev), Terraform (HashiCorp apt repo), lazygit, yazi (`cargo install --locked yazi-fm yazi-cli`).
+Go (latest from go.dev), Terraform (HashiCorp apt repo), lazygit, yazi (`cargo install --force yazi-build`).
 
 ## 3. What each folder is
 | Path | Goes to | Notes |

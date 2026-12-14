@@ -9,5 +9,10 @@ go_start NO-REMOTE
 pasteleria_cruz https://github.com/tastica/pasteleria_cruz.git
 prototype https://github.com/JohnPaul0403/tastica_prototype.git
 tastica https://github.com/tastica/tastica_web.git
-lemo-opuscar NO-REMOTE
+lemo-opuscar https://github.com/lemomo-ai/lemo-opuscar.git
 lemo-opuscar-lib https://github.com/lemomo-ai/lemo-opuscar.git
+# --- added 2026-12-14 (WSL machine) ---
+amrude-ecommerce git@github.com:tastica/amrude-ecommerce.git
+arac_chatbot git@github.com:tastica/american-rent-a-car-chatbot.git
+hotel/delfines NO-REMOTE (copy from the migration folder's projects/hotel.tar.gz)
+reset-usb-backup NO-REMOTE (copy from the migration folder)

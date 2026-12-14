@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "cv-builder": {
+      "source": "claude-office-skills/skills",
+      "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+      "sourceType": "github",
+      "skillPath": "cv-builder/SKILL.md",
+      "computedHash": "a96e8ac70202f07baa01f0b602616c7a613d43fcf56905c986baf5ee1f35c1ee"
+    }
+  }
+}

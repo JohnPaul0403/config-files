@@ -1,0 +1,26 @@
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+[mcp_servers.railway]
+args = ["mcp"]
+command = "railway"
+
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 4
+
+[projects."/home/john/projects/arac_chatbot"]
+trust_level = "trusted"
+
+[projects."/home/john/projects/pasteleria_cruz"]
+trust_level = "trusted"
+
+[projects."/home/john/projects/amrude-ecommerce"]
+trust_level = "trusted"
+
+[projects."/home/john/projects/capstone_demo"]
+trust_level = "trusted"
+
+[apps.connector_68df33b1a2d081918778431a9cfca8ba.tools."canva.upload-asset-from-url"]
+approval_mode = "approve"
