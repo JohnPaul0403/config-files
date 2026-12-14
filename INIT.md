@@ -56,6 +56,7 @@ Go (latest from go.dev), Terraform (HashiCorp apt repo), lazygit, yazi (`cargo i
 | `starship/starship.toml` | `~/.config/starship.toml` | |
 | `nvim/` | `~/.config/nvim` | lazy.nvim. Run `nvim --headless "+Lazy! sync" +qa`. Needs `tree-sitter-cli` (`npm i -g tree-sitter-cli`). |
 | `zed/settings.json` | Windows: `%AppData%\Zed\settings.json` | vim mode on, Rosé Pine dark / Gruvbox Dark light. |
+| `tms/config.toml` | `~/.config/tms/config.toml` | tmux-sessionizer (installed via linuxbrew). |
 | `mise/config.toml` | `~/.config/mise/config.toml` | Ruby 3.4. |
 | `opencode/` | `~/.config/opencode/` | Then run `bun install` there. |
 | `claude/` | `~/.claude/` | `settings.json`, `CLAUDE.md`. See step 4. |
