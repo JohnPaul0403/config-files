@@ -27,10 +27,11 @@ Its `HANDOFF.md` is the takeover guide; follow it together with this file.
 
 What the old WSL machine actually ran, beyond the steps below:
 - **Shell:** the live `~/.zshrc` was the oh-my-zsh one (`shell/zshrc.live`: robbyrussell theme, bun, nvm,
-  railway env, linuxbrew + `tms` tmux-sessionizer), not `shell/zshrc.wsl`. Ask John which one he wants.
-  `install.sh` installs oh-my-zsh but still links `zshrc.wsl`.
+  railway env, linuxbrew + `tms` tmux-sessionizer), not `shell/zshrc.wsl`. John chose it, so `install.sh` links
+  `zshrc.live` (it also activates mise and puts Go, cargo and opencode on PATH).
 - **Extra CLIs:** railway, cloudflared (tunnel creds in `~/.cloudflared`), gh, Go in `~/.local/go`, terraform,
-  lazygit, yazi, rendercv (`uv tool`), linuxbrew with `tms`, codex (`codex/config.toml`), opencode.
+  lazygit, yazi, rendercv (`uv tool`), linuxbrew with `tms`, codex (`codex/config.toml`), opencode, Postman CLI.
+- **Not needed:** `~/.aws` and `~/.azure` (they were links to the Windows side; John doesn't use them anymore).
 - **Lists:** `packages/apt-manual.txt`, `packages/npm-global.json`, `packages/repos.txt`, `packages/skills-lock.json`.
 - **Claude settings:** the live `settings.json` also had an `autoMode` block describing the amrude-ecommerce
   infrastructure. It is left out of this public repo; the full file is in the migration folder's secrets.
@@ -44,8 +45,11 @@ What the old WSL machine actually ran, beyond the steps below:
 It installs apt packages and the toolchains (starship, uv, bun, mise, rustup, nvm + Node 24),
 global CLIs, and tpm, then symlinks configs into place. Re-running is safe.
 
+Then `./scripts/install-sudo-extras.sh` for gh, cloudflared, Ollama and linuxbrew + `tms`.
+
 Not automated (do these by hand, see the comments at the end of the toolchains block in `install.sh`):
-Go (latest from go.dev), Terraform (HashiCorp apt repo), lazygit, yazi (`cargo install --force yazi-build`).
+Go (latest from go.dev, untar to `~/.local/go`), Terraform (release zip into `~/.local/bin`), lazygit (release
+binary into `~/.local/bin`), yazi (`cargo install --force yazi-build`), rendercv (`uv tool install rendercv`).
 
 ## 3. What each folder is
 | Path | Goes to | Notes |
@@ -70,7 +74,7 @@ Go (latest from go.dev), Terraform (HashiCorp apt repo), lazygit, yazi (`cargo i
    `/plugin marketplace add anthropics/claude-plugins-official` and `/plugin marketplace add lemomo-ai/lemo-opuscar`, then install
    `frontend-design@claude-plugins-official`, `lemo-opuscar@lemolab` and `postman@claude-plugins-official`
    (see `claude/installed_plugins.json`).
-3. `claude/CLAUDE.md` says Postman CLI is installed. Install it on this machine too or delete that note.
+3. `claude/CLAUDE.md` says Postman CLI is installed; `install.sh` installs it.
 
 ## 5. Manual steps that need John
 - **SSH key / GitHub:** the private key was deliberately not copied. Either generate a new one

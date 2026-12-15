@@ -33,6 +33,8 @@ curl -fsSL https://claude.ai/install.sh | bash || npm i -g @anthropic-ai/claude-
 (bun add -g omniroute || true)
 (curl -fsSL https://opencode.ai/install | bash || true)
 (curl -fsSL https://ollama.com/install.sh | sh || true)
+# Postman CLI (to ~/.local). Skip its edits to CLAUDE.md/AGENTS.md/.zshrc: claude/CLAUDE.md already has the note.
+command -v postman >/dev/null || (curl -fsSL https://dl-cli.pstmn.io/install/linux64.sh | sh -s -- --skip agent-discovery-hints,agent-plugins --no-modify-path || true)
 mise use -g ruby@3.4
 
 echo "== oh-my-zsh (the old machine's live ~/.zshrc used it, see shell/zshrc.live)"
@@ -42,7 +44,7 @@ echo "== tmux plugin manager"
 [ -d ~/.tmux/plugins/tpm ] || git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 
 echo "== link configs"
-link "$R/shell/zshrc.wsl"            ~/.zshrc
+link "$R/shell/zshrc.live"           ~/.zshrc
 link "$R/git/npmrc"                  ~/.npmrc
 link "$R/tmux/tmux.conf"             ~/.tmux.conf
 link "$R/starship/starship.toml"     ~/.config/starship.toml
@@ -61,4 +63,5 @@ for s in "$R"/agents/skills/*/; do link "$s" ~/.claude/skills/"$(basename "$s")"
 [ -f ~/.gitconfig ] || cp "$R/git/gitconfig" ~/.gitconfig
 
 chsh -s "$(command -v zsh)" || true
+echo "Then run scripts/install-sudo-extras.sh (gh, cloudflared, ollama, linuxbrew + tms)."
 echo "Done. Next: see INIT.md 'Manual steps' (SSH key, logins, nvim/tmux plugin sync)."
